@@ -10,7 +10,7 @@
     "prop-types": "^15.8.1",
     "react": "18",
     "react-dom": "18",
-    "react-router-dom": "6.30.6"
+    "react-router-dom": "7.18.7"
   },
   "scripts": {
     "start": "rollup -c config/rollup.mjs -w",
@@ -57,5 +57,10 @@
     "not dead",
     "not ie <= 11",
     "not op_mini all"
-  ]
+  ],
+  "jest": {
+    "setupFiles": [
+      "<rootDir>/config/jest-setup.js"
+    ]
+  }
 }
