@@ -5,7 +5,6 @@ import json from '@rollup/plugin-json';
 import postcss from 'rollup-plugin-postcss';
 import replace from '@rollup/plugin-replace';
 import resolve from '@rollup/plugin-node-resolve';
-import url from '@rollup/plugin-url';
 import cssnano from 'cssnano';
 import terser from '@rollup/plugin-terser';
 
@@ -35,7 +34,6 @@ export default {
       'process.env.NODE_ENV': JSON.stringify(isDev ? 'development' : 'production'),
       preventAssignment: true
     }),
-    url(),
     postcss({
       extensions: ['.css'],
       plugins: [cssnano()]
